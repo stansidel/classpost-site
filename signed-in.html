@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Signing in – Classpost</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Finishing sign-in…</h1>
+<p>Classpost will close this tab. If it stays open, allow Classpost to access this site in Safari’s extension settings, then connect again.</p>
+</main>
+<script>
+// The extension reads Google's reply from the address. This page never uses it, and removes it if left behind.
+setTimeout(() => history.replaceState(null, '', location.pathname), 10000);
+</script>
+</body>
+</html>
